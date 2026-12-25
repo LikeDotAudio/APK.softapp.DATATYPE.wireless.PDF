@@ -75,6 +75,6 @@ The worker keeps the carriers of each imported file until you import a file with
 ## Limits
 
 - Usable frequencies are above 100 MHz and below 3000 MHz.
-- The parser is written against one SoundBase report.
+- The parser follows the layout of one SoundBase report only.
 - The `name` and `preset` columns are empty in that report. Their reading is not yet seen with data.
 - The worker cannot read text from a scanned image.
