@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
+| [CHARACTER.md](CHARACTER.md) | Character: DATATYPE.wireless.PDF |
 | [PRINCIPLES.md](PRINCIPLES.md) | DATATYPE.wireless.PDF principles |
 <!-- /wiki:index -->

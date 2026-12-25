@@ -36,7 +36,5 @@ Python edge, `IMPORT.file.PDF/Entry.py`, is kept as the declared stub it was.
 - **The dialect is one fixture deep.** The parser is written against one SoundBase report
   (`fixtures/SB PDF.pdf`). Name and Preset are empty in it, so their columns are mapped by header
   position but not yet seen filled.
-- **No page posts a PDF yet.** The Data Migration *Soundbase* frame sends the CSV export as text to
-  `wireless_soundbase`; nothing in the GUI sends a PDF as `content_b64` to `wireless_pdf`.
 - The Python edge is still a stub that nothing calls at run time, excluded from every image
   (`.dockerignore:81`).
