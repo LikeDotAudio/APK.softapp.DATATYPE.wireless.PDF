@@ -73,3 +73,13 @@ The file is compiled into the binary (`SRC/src/lib.rs:40`).
 
 - MQTT, through the shared runner `apk-plugin-runner` and `apkaudio-contracts`, tag `sdk-v2.5` (`SRC/Cargo.toml:34`).
 - MHz frequencies; ITU band names VHF and UHF for the carrier `band` leaf.
+
+## Test path variable, manifest and check
+
+| Item | Contract | Kept by |
+|---|---|---|
+| `APK_WIRELESS_IMPORT_DIR` | folder of `apk_wireless_import` for the Python tests, when it is not installed. Default: the sibling `DATATYPE.wireless.CSV/SRC/python` | `IMPORT.file.PDF/Tests/conftest.py:20` |
+| `display.json` | `name` `Wireless PDF Datatype`, `category` `DATATYPE`, `tech` `rust`, `entry` `SRC/importer/src/lib.rs`, `requires` plugin `wireless_pdf` and service `broker` | `display.json` |
+| `bash SRC/check.sh` | `cargo test --workspace --locked`, then the Python tests when pytest is installed | `SRC/check.sh` |
+
+The worker also sends `APK.audio/System/Log/wireless_pdf/{level}` and retained `APK.audio/System/Problems/wireless_pdf/{key}` through `apk-plugin-runner`.
