@@ -83,3 +83,12 @@ The file is compiled into the binary (`SRC/src/lib.rs:40`).
 | `bash SRC/check.sh` | `cargo test --workspace --locked`, then the Python tests when pytest is installed | `SRC/check.sh` |
 
 The worker also sends `APK.audio/System/Log/wireless_pdf/{level}` and retained `APK.audio/System/Problems/wireless_pdf/{key}` through `apk-plugin-runner`.
+
+## Names in the source that are not contracts
+
+The source holds these names. Each one is not a contract, for the reason given.
+
+| Name | File and line | Why |
+|---|---|---|
+| `APK.audio/System/Protocols/wireless_test/Device/wireless_test_plan_` | `SRC/src/carriers.rs:257` | test value in unit test code: instance of pattern `APK.audio/System/Protocols/<token>/Device/{key}/{leaf}` |
+| `APK.audio/System/Protocols/wireless_pdf/Device/wireless_pdf_plan_` | `SRC/src/lib.rs:246` | test value in unit test code: instance of pattern `APK.audio/System/Protocols/<token>/Device/{key}/{leaf}` |
